@@ -1,7 +1,0 @@
-pandas
-scikit-learn
-pytest
-nbformat
-matplotlib
-tabulate
-pyarrow

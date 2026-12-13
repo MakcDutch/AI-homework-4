@@ -1,9 +1,0 @@
-model,method,acc,no_answer
-sft_trainsyn,pot,0.9901960784313726,0
-sft_trainsyn,cot,0.9509803921568627,0
-sft_trainsyn,pot→cot fallback,0.9901960784313726,0
-sft_trainsyn,adaptive_sc,1.0,0
-sft_grpo,pot,0.9934640522875817,0
-sft_grpo,cot,0.9477124183006536,0
-sft_grpo,pot→cot fallback,0.9934640522875817,0
-sft_grpo,adaptive_sc,1.0,0
