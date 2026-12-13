@@ -1,0 +1,19 @@
+{
+ "base": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+ "data": "/kaggle/input/notebooks/makc77/02teacher-data/out02/sft_pot_train.jsonl,/kaggle/input/notebooks/makc77/02teacher-data/out02/sft_cot_train.jsonl",
+ "out": "/kaggle/working/out03/train",
+ "epochs": 2.0,
+ "lr": 0.0002,
+ "r": 16,
+ "max_len": 1024,
+ "bs": 4,
+ "ga": 4,
+ "seed": 3407,
+ "hub_repo": "MakcDutch/MamayLM-4B-uk-school-math-train",
+ "private": true,
+ "no_merge": false,
+ "n_examples": 2413,
+ "train_minutes": 49.0,
+ "gpu": "Tesla T4",
+ "precision": "fp16"
+}
